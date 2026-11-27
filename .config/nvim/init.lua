@@ -40,6 +40,23 @@ require("config.snippets")
 require("plugins.colorscheme")
 require("plugins.tuxedo")
 
+-- 4.1 Orgmode: agenda, captura y archivos .org.
+--
+-- El paquete se declara en lua/config/pack.lua. No necesita otros plugins:
+-- el parser de tree-sitter se instala con :Org install_treesitter_grammar.
+-- Los atajos globales son <leader>oa (agenda) y <leader>oc (captura).
+require("orgmode").setup({
+	org_agenda_files = { "~/org/**/*" },
+	org_default_notes_file = "~/org/refile.org",
+	org_capture_templates = {
+		t = { description = "Tarea", template = "* TODO %?\n  %u" },
+		n = { description = "Nota", template = "* %?\n  %U" },
+	},
+})
+
+-- LSP experimental de orgmode: completa tags, palabras clave TODO y enlaces.
+vim.lsp.enable("org")
+
 -- 5. LSP (Mason, servidores y diagnósticos)
 require("config.lsp")
 require("config.java")
