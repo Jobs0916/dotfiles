@@ -1,1 +1,3 @@
 (A) 2026-10-26 Modificar el comportamiento de neovim para que no salga la ventana inicial flotante en todo.txt y done.txt
+Cuando recarge los datos, debo configurar las version de neovide para que cargue con una sola ventana y no una terminal adicional.
+
