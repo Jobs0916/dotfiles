@@ -1,5 +1,8 @@
 let g:netrw_dirhistmax  =10
-let g:netrw_dirhistcnt =3
+let g:netrw_dirhistcnt =6
+let g:netrw_dirhist_6='/media/dark/storage/Proyectos/Stress Testing/Pruebas de estres/pos_estres_testing_app'
+let g:netrw_dirhist_5='/home/dark'
+let g:netrw_dirhist_4='/home/dark/dotfiles/.config/nvim/snippets'
 let g:netrw_dirhist_3='/home/dark/dotfiles'
 let g:netrw_dirhist_2='/home/dark/dotfiles/.vim'
 let g:netrw_dirhist_1='/home/dark/dotfiles'
