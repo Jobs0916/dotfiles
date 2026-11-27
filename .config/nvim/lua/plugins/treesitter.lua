@@ -15,6 +15,9 @@ local ts_langs = {
 	"java",
 	"go",
 	"xml",
+	"javascript",
+	"make",
+	"css",
 	-- Bibliotecas de Go
 	-- "scheme",
 	-- "diff",
