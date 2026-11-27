@@ -157,6 +157,7 @@ export PATH="$PATH:/usr/bin/batcat"
 export PATH="$PATH:/usr/bin/typst"
 export PATH="$PATH:/home/dark/.nvm/versions/node/v22.15.0/bin/"
 export PATH="$PATH:/usr/local/go/bin"
+export PATH=$PATH:$(go env GOPATH)/bin
 # export PATH=~/.cache/rebar3/bin:$PATH
 alias docker-compose='docker compose'
 alias lzd='lazydocker'
@@ -166,7 +167,7 @@ alias lzd='lazydocker'
 export ANDROID_HOME=$HOME/MyAndroidConfig/Sdk
 export PATH=$PATH:$ANDROID_HOME/tools/allure/bin
 export ANDROID_SDK_ROOT=$ANDROID_HOME
-export PATH=$PATH:$ANDROID_HOME/platform-tools:$ANDROID_HOME/cmdline-tools/latest/bin
+export PATH=$PATH:$ANDROID_HOME/platform-tools:$ANDROID_HOME/emulator:$ANDROID_HOME/cmdline-tools/latest/bin
 
 eval "$(starship init bash)"
 # [ -f ~/.fzf.bash ] && source ~/.fzf.bash
