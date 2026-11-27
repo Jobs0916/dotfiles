@@ -180,11 +180,15 @@ export NVM_DIR="$HOME/.nvm"
 [ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion"  # This loads nvm bash_completion
 . "$HOME/.cargo/env"
 
+# . "$HOME/.local/bin/env"
+export EDITOR=nvim
+export VISUAL=nvim
+
+export FPCDIR="/usr/share/fpcsrc"  # Ruta a las fuentes de FPC
+export PP="/usr/bin/ppcx64"        # Ruta al compilador (para 64 bits)
+export LAZARUSDIR="/usr/lib/lazarus/3.0/" 
 
 #THIS MUST BE AT THE END OF THE FILE FOR SDKMAN TO WORK!!!
 export SDKMAN_DIR="$HOME/.sdkman"
 [[ -s "$HOME/.sdkman/bin/sdkman-init.sh" ]] && source "$HOME/.sdkman/bin/sdkman-init.sh"
 
-# . "$HOME/.local/bin/env"
-export EDITOR=nvim
-export VISUAL=nvim
