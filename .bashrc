@@ -171,6 +171,7 @@ export PATH=$PATH:$ANDROID_HOME/platform-tools:$ANDROID_HOME/emulator:$ANDROID_H
 
 eval "$(starship init bash)"
 # [ -f ~/.fzf.bash ] && source ~/.fzf.bash
+export FZF_DEFAULT_OPTS=" --border --info=inline --border --info=inline --prompt='> ' --cycle --preview 'if [ -d {} ]; then ls -la {}; else head -n 50 {}; fi' --preview-window='~3,border-double' --preview-label='🔍 Vista Previa' "
 
 eval "$(zoxide init bash --cmd cd)"
 
