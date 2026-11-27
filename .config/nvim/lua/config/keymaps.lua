@@ -60,6 +60,16 @@ vim.keymap.set(
 vim.keymap.set("v", "<", "<gv", { desc = "Indenta a la izquierda y mantiene la selección", silent = true })
 vim.keymap.set("v", ">", ">gv", { desc = "Indenta a la derecha y mantiene la selección", silent = true })
 
+-- Alineación en columnas (implementación en lua/config/align.lua)
+-- En modo normal alinea el bloque contiguo actual; en visual, la selección.
+local function align_keymap(lhs, command, desc)
+	vim.keymap.set({ "n", "x" }, lhs, command, { desc = desc, silent = true })
+end
+
+align_keymap("<leader>a=", ":Alinear =<CR>", "Alinear bloque/selección usando '='")
+align_keymap("<leader>a:", ":Alinear :<CR>", "Alinear bloque/selección usando ':'")
+align_keymap("<leader>aa", ":Alinear<CR>", "Alinear bloque/selección (separador automático)")
+
 -- Navegación de buffers
 vim.keymap.set("n", "<Tab>", ":bnext <CR>", { desc = "Navega hacia el próximo buffer", silent = true })
 vim.keymap.set("n", "<S-Tab>", ":bprev<CR>", { desc = "Navega hacia el buffer anterior", silent = true })

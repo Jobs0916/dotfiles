@@ -1,0 +1,63 @@
+*alinear.txt*  Alineación de bloques en columnas
+
+==============================================================================
+CONTENIDO                                             *alinear* *Alinear*
+
+Comando y atajos para alinear líneas de un bloque o selección visual,
+insertando espacios para que el separador quede en la misma columna.
+
+Ejemplo: >
+
+    variable = 123
+    total_numeros_a buscar = 40
+    cantidad_pendiente = 3
+<
+queda: >
+
+    variable               = 123
+    total_numeros_a buscar = 40
+    cantidad_pendiente     = 3
+<
+
+COMANDOS                                              *:Alinear*
+
+:Alinear [separador] [espacios]
+    Alinea el bloque contiguo bajo el cursor. Con rango, alinea ese rango.
+    Sin [separador], lo detecta automáticamente entre =, :, =>, ->, +=, ...,
+    y algunos más.
+    [espacios] es la separación antes del separador (por defecto 1).
+
+    Ejemplos: >
+        :Alinear
+        :Alinear =
+        :Alinear : 2
+        :'<,'>Alinear =>
+<
+
+ATAJOS                                                *alinear-atajos*
+
+<leader>a=   Alinea el bloque actual o la selección con "=".
+<leader>a:   Alinea el bloque actual o la selección con ":".
+<leader>aa   Alinea detectando el separador automáticamente.
+
+El bloque actual es el conjunto de líneas contiguas no vacías alrededor del
+cursor. En modo visual se usa la selección.
+
+DETALLES                                              *alinear-detalles*
+
+- La parte izquierda se recorta y se rellena con espacios.
+- Se conserva la indentación.
+- No se tocan los separadores dentro de cadenas.
+- No se parten operadores compuestos (+=, ==, =>, !=, >=, <=, ..=).
+- En ":" se exige un espacio a algún lado para no confundir "obj:metodo()".
+- Las líneas sin el separador se dejan intactas; las líneas en blanco separan
+  bloques.
+
+IMPLEMENTACIÓN                                        *alinear-implementacion*
+
+- lua/config/align.lua        motor de alineación
+- lua/config/commands.lua     definición de :Alinear
+- lua/config/keymaps.lua      atajos <leader>a...
+- lua/plugins/which-key.lua   grupo "[A]linear"
+
+ vim:tw=78:ts=8:noet:ft=help:norl:

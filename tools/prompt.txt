@@ -1,0 +1,29 @@
+Creame un atajo de comando en  neovim con lua 
+donde coloque todos los componentes que le pase en una columna  separados por  la distancia del   
+elemneto entre ellos que se decida.
+
+
+ejemplo1
+
+- antes
+variable               = 123
+total_numeros_a buscar = 40
+cantidad_pendiente     = 3
+
+- despues
+variable               = 123
+total_numeros_a buscar = 40
+cantidad_pendiente     = 3
+
+
+ejemplo2
+
+- antes
+variableq            : 123
+total_buscar         : 40
+cantidades_pendiente : 3
+
+- despues
+variableq            : 123
+total_buscar         : 40
+cantidades_pendiente : 3
