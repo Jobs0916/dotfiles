@@ -111,6 +111,8 @@ alias th="thunar"
 alias tns='tmux new -s'
 alias bashrc="nvim ~/.bashrc; cd -"
 alias bat="batcat"
+alias nvf='nvim $( ls | fzf )'
+alias nv='nvim'
 
 ## Descomentar 1as lineas para descargar, sino se puede modificar el proyecto
 # alias idwm="git clone https://github.com/bakkeby/dwm-flexipatch ~/dotfiles/suckless/dwmf"
@@ -156,6 +158,8 @@ export PATH="$PATH:/usr/bin/typst"
 export PATH="$PATH:/home/dark/.nvm/versions/node/v22.15.0/bin/"
 export PATH="$PATH:/usr/local/go/bin"
 # export PATH=~/.cache/rebar3/bin:$PATH
+alias docker-compose='docker compose'
+alias lzd='lazydocker'
 
 
 # Configuracion de Android
